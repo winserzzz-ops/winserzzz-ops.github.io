@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "io.github.winserzzz_ops.twa",
-        "sha256_cert_fingerprints": ["57:A0:DD:CE:5D:31:29:6B:89:17:0D:FA:EF:86:E8:84:1B:F9:B6:8C:D8:43:AF:C0:34:01:94:50:3B:ED:6E:59"]
+        "sha256_cert_fingerprints": ["DA:5B:C6:9D:A7:3E:96:BC:E3:C9:86:F2:0C:BF:6D:F6:AF:7B:C4:7E:8A:70:B8:F5:40:39:06:1D:C3:14:43:6D"]
       }
     }]
